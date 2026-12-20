@@ -15,12 +15,9 @@ scenarios run only through a closed `workflow_dispatch` choice.
 
 The workflow is pinned to:
 
-`6c0050de328ac083e69fbac8971a317689c2c1d6`
+`87e6fc70b873225c4ec8bfa245a1eef32c4f868e`
 
-That SHA is the Engineering Standards `1.2.0` release candidate validated by
-this canary. It becomes an authoritative released revision only after the
-required protected review, release approval, tag, and GitHub Release lifecycle
-complete. Moving branches, tags, shortened SHAs, and caller-selected standards
+This is an isolated validation revision for Engineering Standards PR #133. Moving branches, tags, shortened SHAs, and caller-selected standards
 references are not permitted.
 
 ## Validation
